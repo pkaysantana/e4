@@ -56,8 +56,8 @@ ax.plot(xx, slope * xx + intercept, '-', color='#d8552a', lw=1.8, zorder=2,
 for m, xi, yi in zip(sorted(files), x, y):
     ax.annotate(f'  {m}', (xi, yi), fontsize=9, va='center')
 ax.set_xlabel('log$_{10}$ [SO$_3^{2-}$] / mol dm$^{-3}$')
-ax.set_ylabel("log$_{10}$ k'$ / s$^{-1}$")
-ax.set_title("log$_{10}$ k'$ vs log$_{10}$ [SO$_3^{2-}$] at constant ionic strength (I = 0.30 mol dm$^{-3}$)")
+ax.set_ylabel("log$_{10}$($k\prime$ / s$^{-1}$)")
+ax.set_title("log$_{10}$($k\prime$) vs log$_{10}$ [SO$_3^{2-}$] at constant ionic strength (I = 0.30 mol dm$^{-3}$)")
 ax.legend()
 ax.grid(alpha=0.3)
 fig.tight_layout()
