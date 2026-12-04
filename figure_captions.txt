@@ -1,0 +1,26 @@
+Figure captions — ln A vs time plots
+=====================================
+
+Figure 1 (lnA_mixture1.png):
+Plot of ln A against time for Mixture 1 (Solution I: [SO3^2-] = 0.04 mol dm^-3, I = 0.30 mol dm^-3), recorded at 495.15 nm. The straight line is a least-squares fit over the initial linear region (t <= 600 s); its slope gives the pseudo-first-order rate constant k' = (1.77 +/- 0.02) x 10^-3 s^-1 (R^2 = 0.993).
+
+Figure 2 (lnA_mixture2.png):
+Plot of ln A against time for Mixture 2 (Solution II: [SO3^2-] = 0.06 mol dm^-3, I = 0.30 mol dm^-3), recorded at 594.15 nm. The straight line is a least-squares fit over the initial linear region (t <= 600 s); its slope gives the pseudo-first-order rate constant k' = (2.11 +/- 0.02) x 10^-3 s^-1 (R^2 = 0.997).
+
+Figure 3 (lnA_mixture3.png):
+Plot of ln A against time for Mixture 3 (Solution III: [SO3^2-] = 0.08 mol dm^-3, I = 0.30 mol dm^-3), recorded at 594.15 nm. The straight line is a least-squares fit over the initial linear region (t <= 600 s); its slope gives the pseudo-first-order rate constant k' = (4.38 +/- 0.04) x 10^-3 s^-1 (R^2 = 0.996).
+
+Figure 4 (lnA_mixture4.png):
+Plot of ln A against time for Mixture 4 (Solution IV: [SO3^2-] = 0.10 mol dm^-3, I = 0.30 mol dm^-3), recorded at 594.15 nm. The straight line is a least-squares fit over the initial linear region (t <= 600 s); its slope gives the pseudo-first-order rate constant k' = (3.36 +/- 0.02) x 10^-3 s^-1 (R^2 = 0.999).
+
+Figure 5 (lnA_mixture5.png):
+Plot of ln A against time for Mixture 5 (Solution V: [SO3^2-] = 0.02 mol dm^-3, I = 0.06 mol dm^-3), recorded at 594.15 nm. The straight line is a least-squares fit over the initial linear region (t <= 600 s); its slope gives the pseudo-first-order rate constant k' = (1.18 +/- 0.01) x 10^-3 s^-1 (R^2 = 0.996).
+
+Figure 6 (lnA_mixture6.png):
+Plot of ln A against time for Mixture 6 (Solution VI: [SO3^2-] = 0.02 mol dm^-3, I = 0.09 mol dm^-3), recorded at 594.15 nm. The straight line is a least-squares fit over the initial linear region (t <= 600 s); its slope gives the pseudo-first-order rate constant k' = (8.60 +/- 0.04) x 10^-4 s^-1 (R^2 = 0.999).
+
+Figure 7 (lnA_mixture7.png):
+Plot of ln A against time for Mixture 7 (Solution VII: [SO3^2-] = 0.02 mol dm^-3, I = 0.12 mol dm^-3), recorded at 594.15 nm. The straight line is a least-squares fit over the initial linear region (t <= 600 s); its slope gives the pseudo-first-order rate constant k' = (4.39 +/- 0.09) x 10^-4 s^-1 (R^2 = 0.980).
+
+Figure 8 (lnA_mixture8.png):
+Plot of ln A against time for Mixture 8 (Solution VIII: [SO3^2-] = 0.02 mol dm^-3, I = 0.15 mol dm^-3), recorded at 594.15 nm. The straight line is a least-squares fit over the initial linear region (t <= 600 s); its slope gives the pseudo-first-order rate constant k' = (7.85 +/- 0.02) x 10^-4 s^-1 (R^2 = 0.9995).
